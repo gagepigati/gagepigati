@@ -1,0 +1,25 @@
+# Hi, I'm Gage Pigati
+
+I'm studying computer science at Southern New Hampshire University and looking for an entry-level IT support role. Outside of class, I manage servers and troubleshoot PC issues. I enjoy figuring out why something broke and explaining the fix in plain language.
+
+## Personal projects
+
+### [Codename Pigati](https://codename-pigati.netlify.app/) · Web development
+I wanted everyone in the room to be able to read the board on a TV. I used HTML, CSS, and JavaScript to create a full-screen word board with 25 randomized cards and an undo button. I deployed it on Netlify.
+
+### Forgotten Wilds · Game design
+I'm designing a 2D exploration game in Godot 4. In the prototype, players can slip past patrol drones by breaking line of sight and hiding in bushes. I'm using playtests to refine how clearly players can tell when they've been spotted.
+
+### Puzzle automation · JavaScript
+I worked on a browser script that reads a puzzle board from canvas pixels and uses breadth-first search to find escape routes. It compares possible moves to decide which path to block.
+
+## Selected coursework
+
+### [Contact service and automated tests](https://github.com/gagepigati/CS-320-Software-Test-Automation)
+I built a Java service for managing contacts and wrote JUnit tests to check how it handles invalid input and changes to existing records.
+
+### [Artemis Financial security assessment](https://github.com/gagepigati/CS-305-Software-Security)
+I reviewed Java code and dependency scan results, then prioritized fixes based on the risks they posed to the business.
+
+### [Course advising tool](https://github.com/gagepigati/CS-300-Portfolio)
+I built a C++ program that reads a CSV file, sorts courses, and lets advisors look up prerequisites by course number.
