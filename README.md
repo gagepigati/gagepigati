@@ -4,13 +4,13 @@ I'm studying computer science at Southern New Hampshire University and looking f
 
 ## Personal projects
 
-### [Codename Pigati](https://codename-pigati.netlify.app/) · Web development
+### [Codename Pigati](https://codename-pigati.netlify.app/) · Web development · [Project notes](https://github.com/gagepigati/codename-pigati)
 I wanted everyone in the room to be able to read the board on a TV. I used HTML, CSS, and JavaScript to create a full-screen word board with 25 randomized cards and an undo button. I deployed it on Netlify.
 
-### Forgotten Wilds · Game design
+### [Forgotten Wilds](https://github.com/gagepigati/forgotten-wilds) · Game design
 I'm designing a 2D exploration game in Godot 4. In the prototype, players can slip past patrol drones by breaking line of sight and hiding in bushes. I'm using playtests to refine how clearly players can tell when they've been spotted.
 
-### Puzzle automation · JavaScript
+### [Puzzle automation](https://github.com/gagepigati/puzzle-automation) · JavaScript
 I worked on a browser script that reads a puzzle board from canvas pixels and uses breadth-first search to find escape routes. It compares possible moves to decide which path to block.
 
 ## Selected coursework
