@@ -1,6 +1,6 @@
 # Hi, I'm Gage Pigati
 
-I'm working within the field of computer science and looking for an IT support role. Outside of work, I manage servers and troubleshoot PC issues. I enjoy figuring out why something broke and explaining the fix in plain language. I love working hands on with hardware, as well as making fun things online! 
+I'm working within the field of computer science and looking for an IT support role. Outside of work, I enjoy troubleshooting PC issues managing software desgins. I enjoy figuring out why something broke and how i can fix it. I love working hands on with hardware, as well as making fun things online! 
 
 ## Personal projects
 
